@@ -221,7 +221,7 @@ exit /b 0
 
 :launch_vivado
 shift
-start "" "%VROOT%\bin\unwrapped\win64.o\vvgl.exe" "%VROOT%\bin\vivado.bat" %1 %2 %3 %4 %5 %6 %7 %8 %9
+start "" "%VROOT%\bin\unwrapped\win64.o\vvgl.exe" %VROOT%\bin\vivado.bat %1 %2 %3 %4 %5 %6 %7 %8 %9
 exit /b 0
 
 :launch_sdk
